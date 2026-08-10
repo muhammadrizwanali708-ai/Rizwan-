@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@layer utilities {
+  /* Custom scrollbar styling for dark theme */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+/* Custom Keyframe Animations for Rizwan Aurora Glow */
+@keyframes auroraPulse {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(6, 182, 212, 0.25), 0 0 30px rgba(168, 85, 247, 0.15);
+    border-color: rgba(6, 182, 212, 0.5);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(6, 182, 212, 0.45), 0 0 45px rgba(168, 85, 247, 0.3);
+    border-color: rgba(168, 85, 247, 0.6);
+  }
+}
+
+@keyframes auroraGradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes floatLight {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(3deg);
+  }
+}
+
+/* Signature Rizwan Aurora Glow utility class */
+.rizwan-aurora-glow {
+  position: relative;
+}
+
+.rizwan-aurora-glow::before {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(135deg, rgba(6, 182, 212, 0.6), rgba(168, 85, 247, 0.6), rgba(45, 212, 191, 0.6));
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  animation: auroraPulse 4s infinite ease-in-out;
+}
+
+.aurora-btn-glow {
+  background: linear-gradient(135deg, #06b6d4, #3b82f6, #a855f7);
+  background-size: 200% 200%;
+  animation: auroraGradientShift 6s ease infinite;
+  box-shadow: 0 4px 20px -2px rgba(6, 182, 212, 0.4);
+}
+
+.aurora-card-glass {
+  background: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.aurora-card-glass:hover {
+  border-color: rgba(6, 182, 212, 0.35);
+  box-shadow: 0 8px 30px -4px rgba(6, 182, 212, 0.15);
+}
+
+.aurora-text-gradient {
+  background: linear-gradient(135deg, #38bdf8 0%, #2dd4bf 50%, #c084fc 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}

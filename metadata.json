@@ -1,0 +1,6 @@
+{
+  "name": "Zenvora",
+  "description": "Zenvora - Pakistan's favorite mobile shopping store featuring Cash on Delivery, EasyPaisa/JazzCash options, local city delivery, flash sales, customer reviews, and order management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
